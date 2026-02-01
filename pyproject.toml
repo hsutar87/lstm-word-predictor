@@ -1,0 +1,3 @@
+[project]
+name = "LSTM-WORD-PREDICTOR"
+version = "0.1.0"

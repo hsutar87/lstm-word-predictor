@@ -1,0 +1,7 @@
+# .gitignore content
+data/raw/*
+data/processed/*
+models/*.pth
+__pycache__/
+.venv/
+.DS_Store
